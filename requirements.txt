@@ -1,0 +1,10 @@
+isort==5.13.2
+black==24.8.0
+seaborn==0.13.1
+scipy==1.11.4
+scikit-learn==1.2.2
+simplemma==1.0.0
+torch==2.3.1
+matplotlib==3.7.1
+numpy==1.25.2
+lkh==2.0.0
